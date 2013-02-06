@@ -1,5 +1,5 @@
 
-
+Welcome
 
 # Goldstar API Documentation
 
