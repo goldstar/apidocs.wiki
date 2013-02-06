@@ -1,6 +1,6 @@
 ## Goldstar API Documentation
 
-The Goldstar API enables developers to build functionality on top of Goldstar. Only a small amount of functionality is exposed through these APIs. They are works in progress. Your feedback, input and suggestions are welcomed.
+The [Goldstar](http://www.goldstar.com/) API enables developers to build functionality on top of Goldstar. Only a small amount of functionality is exposed through these APIs. They are works in progress. Your feedback, input and suggestions are welcomed.
 
 The APIs are aimed:
 * Dealwire Partners (affiliates)
