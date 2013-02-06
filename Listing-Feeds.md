@@ -1,5 +1,4 @@
-
-## Listing Feeds
+## Feed Access
 
 The listings feed can only be access by API partners who have been assigned an API key by Goldstar. If you are a partner and wish to access the Goldstar listing feed but do not already have an API key, please send us a request for one. If you have an API key already, you may access the feed by going to the following url
 
