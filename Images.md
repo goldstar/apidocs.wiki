@@ -14,3 +14,6 @@ Images are served through our images API.
 * Fixed height image (width varies): `http://images.goldstar.com/gse_media/109/6/journeyuterus-072409.jpg?h=200`
 * Max size (width or height will vary): `http://images.goldstar.com/gse_media/109/6/journeyuterus-072409.jpg?h=200&w=100`
 * Fix sized (turn on cropping): `http://images.goldstar.com/gse_media/109/6/journeyuterus-072409.jpg?h=200&w=100&c=1`
+
+
+[[Home]]
