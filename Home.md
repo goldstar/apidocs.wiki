@@ -14,3 +14,4 @@ The following APIs are currently available:
 * [[Will-Calls]]
 * [[Images]]
 * [[Territories]] (aka markets)
+* [[Categories]]
