@@ -15,4 +15,4 @@ The following APIs are currently available:
 * [[Images]]
 * [[Territories]] (aka markets)
 * [[Categories]]
-* [[User-endpoint]]
+* [User](User-endpoint)
