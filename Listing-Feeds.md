@@ -18,7 +18,7 @@ By accessing the feed you will be given a list of event listings available for y
 * `not_category_id` scopes the results to exclude specific categories.
 * `from_date` and `to_date` will scope your results to events with shows/performances on the specified date or in the range.
 * `max_price` scopes the results to listings which have an offer for sale at the specified amount or less.
-* `limit will` reduce the number of results returned. Since the results are sorted by popularity, this will give you the x most popular listings.
+* `limit` will reduce the number of results returned. Since the results are sorted by popularity, this will give you the x most popular listings.
 * `deal_of_the_day` will give you just our featured daily listings. There are 3 different deal_of_the_day flags. You can get multiple (or all) the deal of the day listings using the same syntax as multiple categories. The three special deal types are:
   * `0`: Featured this week.
   * `1`: Featured today.
@@ -26,6 +26,7 @@ By accessing the feed you will be given a list of event listings available for y
 * `badge` will give you just the listings that have badges. There are 3 different badges:
   * `hot_seller`: listings that are selling exceptionally well over the the last 48 hours.
   * `roar`: listings that have receive Goldstar's Roar of the Crowd designation for high ratings and excellent reviews.
+* `page` and `per_page` can be used together to paginate the feed.
 
 ## Feed Format
 
