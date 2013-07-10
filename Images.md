@@ -5,6 +5,8 @@ Images are served through our images API.
 * `h=<pixels>` pixels max height for thumbnail
 * `w=<pixels>` max width for thumbnail
 * `c=1` allow cropping thumbnail. Use with the h & w options to get an exact size.
+* `q=<quality>` adjust the jpeg compression
+* `p=1` use a progressive (interlaced) format if available
 
 
 ## Examples
