@@ -8,7 +8,7 @@ Categories are genres or types of events that Goldstar offers. A list of Goldsta
 
 ## Current values
 
-For convenience, here's the category list as of 2013-02-20:
+For convenience, here's the category list as of 2013-07-10:
 
 1. Comedy
 2. Dance
