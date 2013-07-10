@@ -11,16 +11,18 @@ Categories are genres or types of events that Goldstar offers. A list of Goldsta
 For convenience, here's the category list as of 2013-02-20:
 
 1. Comedy
-2. Performing Arts
-3. Jazz
+2. Dance
 4. Sports
-5. Unique Ideas
-6. Popular Music
+5. Tours & Cruises
+6. Music
 7. Classical
 8. Family
 9. Theater
-10. Classic Rock
-11. Spas & Massage
-12. Film
-13. Food & Social
-14. Attractions
+11. Shopping & Spa
+12. Movies
+13. Foodie
+14. Museums & Attractions
+15. Lectures & Classes
+16. Nightlife
+17. Circus & Magic
+18. Activities & Competitions
