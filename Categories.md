@@ -1,8 +1,7 @@
-Categories are genres or types of events that Goldstar offers. A list of Goldstar's current categories is available by API. This list changes regularly. Available in JSON and XML formats.
+Categories are genres or taggings of events that Goldstar offers. The category could reflect the content (e.g. "Theatre"), the context (e.g. "Good for Groups"), or a seasonal promotion (e.g. "Valentine's Day Gifts"). The list of potential categories changes regularly with new categories being added and others being deactivated. Available in JSON and XML formats.
 
     http://www.goldstar.com/api/categories.json?api_key=<api_key>
 
 ## Parameters
 
 * None
-
